@@ -1,2 +1,6 @@
 node_modules
 .env
+
+# Kullanıcı yüklemeleri ve loglar
+uploads/
+logs/
